@@ -1,5 +1,8 @@
 # 🌌 ARI-TÖZ: Minimalist Yaşam ve Arınma Rehberi
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 > **"Bunca varlık var iken, gitmez gönül darlığı."** — Yunus Emre
 >
 > **"Dünya bir köprüdür; üzerinden geçin ama üzerine ev inşa etmeyin."**
